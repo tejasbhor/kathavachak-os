@@ -1,0 +1,3 @@
+{
+  "extends": "@KathavachakOS/config/tsconfig.base.json"
+}
