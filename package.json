@@ -15,6 +15,7 @@
     "db:studio": "pnpm --filter @KathavachakOS/db db:studio",
     "db:generate": "pnpm --filter @KathavachakOS/db db:generate",
     "db:migrate": "pnpm --filter @KathavachakOS/db db:migrate",
+    "db:seed": "pnpm --filter web db:seed",
     "check": "biome check --write .",
     "prepare": "husky"
   },

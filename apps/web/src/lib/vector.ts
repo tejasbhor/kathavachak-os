@@ -12,6 +12,7 @@ import postgres from "postgres";
  *
  * @see https://github.com/pgvector/pgvector
  */
+// biome-ignore lint/style/noNonNullAssertion: database url is validated at runtime
 export const sql = postgres(process.env.PGVECTOR_DATABASE_URL ?? process.env.DATABASE_URL!);
 
 export interface EmbeddingRecord {

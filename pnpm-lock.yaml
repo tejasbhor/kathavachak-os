@@ -63,6 +63,9 @@ importers:
       '@KathavachakOS/auth':
         specifier: workspace:*
         version: link:../../packages/auth
+      '@KathavachakOS/db':
+        specifier: workspace:*
+        version: link:../../packages/db
       '@KathavachakOS/env':
         specifier: workspace:*
         version: link:../../packages/env
@@ -105,6 +108,9 @@ importers:
       dotenv:
         specifier: 'catalog:'
         version: 17.4.2
+      drizzle-orm:
+        specifier: ^0.45.2
+        version: 0.45.2(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.22.0)(postgres@3.4.9)
       geist:
         specifier: ^1.7.2
         version: 1.7.2(next@16.2.9(@babel/core@7.29.7)(@playwright/test@1.61.1)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))
@@ -226,6 +232,9 @@ importers:
       dotenv:
         specifier: 'catalog:'
         version: 17.4.2
+      drizzle-orm:
+        specifier: ^0.45.2
+        version: 0.45.2(@types/pg@8.20.0)(kysely@0.28.17)(pg@8.22.0)(postgres@3.4.9)
       zod:
         specifier: 'catalog:'
         version: 4.4.3

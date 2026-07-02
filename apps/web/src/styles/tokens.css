@@ -1,0 +1,165 @@
+/**
+ * Kathavachak OS — Design Token Primitives (Layer 1)
+ *
+ * ╔══════════════════════════════════════════════════════════╗
+ * ║  THIS IS THE SINGLE SOURCE OF TRUTH FOR BRAND COLORS.   ║
+ * ║  To change the palette, edit ONLY this file.            ║
+ * ║  Semantic tokens (index.css) reference these vars.      ║
+ * ║  Components reference semantic tokens.                  ║
+ * ║  Nothing references these primitives directly.          ║
+ * ╚══════════════════════════════════════════════════════════╝
+ *
+ * Architecture:
+ *   Layer 1: Primitives (this file)     --kv-amber-500
+ *   Layer 2: Semantic tokens (index.css) --primary
+ *   Layer 3: Tailwind @theme bindings    bg-primary
+ */
+
+:root {
+  /* ─── Amber / Primary Brand Palette ─── */
+  --kv-amber-50:  #fffaeb;
+  --kv-amber-100: #ffedc2;
+  --kv-amber-200: #ffde99;
+  --kv-amber-300: #ffcc70;
+  --kv-amber-400: #ffb747;
+  --kv-amber-500: #f99c1e;  /* PRIMARY BRAND COLOR */
+  --kv-amber-600: #d47a0f;
+  --kv-amber-700: #ad5a03;
+  --kv-amber-800: #874000;
+  --kv-amber-900: #612b00;
+
+  /* ─── Brown / Secondary Palette ─── */
+  --kv-brown-50:  #fdf5ee;
+  --kv-brown-100: #f7e3cb;
+  --kv-brown-200: #f0c99a;
+  --kv-brown-300: #e8a868;
+  --kv-brown-400: #c47b35;
+  --kv-brown-500: #9e5a18;
+  --kv-brown-600: #7b4007;  /* SECONDARY BRAND COLOR */
+  --kv-brown-700: #5c2e03;
+  --kv-brown-800: #3d1d01;
+  --kv-brown-900: #1e0e00;
+
+  /* ─── Neutral / Grey Palette ─── */
+  --kv-neutral-0:   #ffffff;
+  --kv-neutral-50:  #fafafa;
+  --kv-neutral-100: #f5f5f5;
+  --kv-neutral-150: #f1f1f1;
+  --kv-neutral-200: #dbdbdb;
+  --kv-neutral-300: #c4c4c4;
+  --kv-neutral-400: #949494;
+  --kv-neutral-500: #646464;
+  --kv-neutral-600: #3e3e3e;
+  --kv-neutral-700: #2e2e2e;  /* LIGHT THEME BODY TEXT */
+  --kv-neutral-800: #1a1a1a;
+  --kv-neutral-900: #141414;  /* DARK THEME BG CONTAINER */
+  --kv-neutral-950: #0a0a0a;
+
+  /* ─── Dark Theme Surface Palette ─── */
+  --kv-dark-bg-layout:    #1d1d1d;
+  --kv-dark-bg-container: #141414;
+  --kv-dark-bg-elevated:  #272727;
+  --kv-dark-fill:         #3e3e3e;
+  --kv-dark-fill-2:       #303030;
+  --kv-dark-fill-3:       #272727;
+  --kv-dark-fill-4:       #1d1d1d;
+  --kv-dark-border:       #3e3e3e;
+  --kv-dark-border-2:     #303030;
+
+  /* ─── Amber Dark Mode Variants ─── */
+  --kv-amber-dark-500:  #dc9f3f;
+  --kv-amber-dark-bg:   #312313;
+  --kv-amber-dark-bg-h: #4d3617;
+  --kv-amber-dark-brd:  #5b4523;
+  --kv-amber-dark-text: #f8e6bd;
+
+  /* ─── Status Colors ─── */
+  --kv-success:        #52c41a;
+  --kv-success-bg:     #f6ffed;
+  --kv-success-border: #b6eb8f;
+  --kv-warning:        #faad14;
+  --kv-warning-bg:     #fffbe6;
+  --kv-warning-border: #ffe58f;
+  --kv-error:          #ff4d4f;
+  --kv-error-bg:       #fff2f0;
+  --kv-error-border:   #ffccc7;
+
+  /* ─── Dark Status Colors ─── */
+  --kv-success-dark:        #64b537;
+  --kv-success-dark-bg:     #192913;
+  --kv-warning-dark:        #dcaa37;
+  --kv-warning-dark-bg:     #312512;
+  --kv-error-dark:          #dc6966;
+  --kv-error-dark-bg:       #32191a;
+
+  /* ─── Typography Scale ─── */
+  --kv-font-sans:      var(--font-inter, 'Inter'), 'system-ui', sans-serif;
+  --kv-font-marketing: var(--font-manrope, 'Manrope'), 'system-ui', sans-serif;
+  --kv-font-editorial: var(--font-playfair, 'Playfair Display'), 'Georgia', serif;
+  --kv-font-mono:      var(--font-geist-mono, 'Geist Mono'), monospace;
+
+  --kv-text-xs:   0.75rem;  /* 12px */
+  --kv-text-sm:   0.875rem; /* 14px */
+  --kv-text-base: 1rem;     /* 16px */
+  --kv-text-lg:   1.25rem;  /* 20px */
+  --kv-text-xl:   1.75rem;  /* 28px */
+  --kv-text-2xl:  2.25rem;  /* 36px */
+  --kv-text-3xl:  3.5rem;   /* 56px */
+  --kv-text-4xl:  4rem;     /* 64px */
+
+  --kv-leading-body:    1.5714;
+  --kv-leading-heading: 1.25;
+  --kv-weight-normal:   400;
+  --kv-weight-medium:   500;
+  --kv-weight-semibold: 600;
+  --kv-weight-bold:     700;
+
+  /* ─── Spacing & Sizing ─── */
+  --kv-size-1:  0.25rem;  /* 4px  */
+  --kv-size-2:  0.5rem;   /* 8px  */
+  --kv-size-3:  0.75rem;  /* 12px */
+  --kv-size-4:  1rem;     /* 16px */
+  --kv-size-5:  1.25rem;  /* 20px */
+  --kv-size-6:  1.5rem;   /* 24px */
+  --kv-size-8:  2rem;     /* 32px */
+  --kv-size-12: 3rem;     /* 48px */
+
+  /* ─── Border Radius ─── */
+  --kv-radius-xs: 0.25rem;   /* 4px  */
+  --kv-radius-sm: 0.5rem;    /* 8px  */
+  --kv-radius-md: 0.75rem;   /* 12px */
+  --kv-radius-lg: 0.875rem;  /* 14px */
+  --kv-radius-xl: 1rem;      /* 16px */
+  --kv-radius-full: 9999px;
+
+  /* ─── Motion ─── */
+  --kv-duration-fast: 0.1s;
+  --kv-duration-mid:  0.2s;
+  --kv-duration-slow: 0.3s;
+  --kv-ease-in-out: cubic-bezier(0.645, 0.045, 0.355, 1);
+  --kv-ease-out:    cubic-bezier(0.215, 0.61, 0.355, 1);
+
+  /* ─── Layout Dimensions ─── */
+  --kv-sidebar-width:     15rem;    /* 240px */
+  --kv-sidebar-collapsed: 4.25rem;  /* 68px  */
+  --kv-header-height:     3.5rem;   /* 56px  */
+
+  /* ─── Shell Spacing ─── */
+  --kv-shell-padding:    1.5rem;  /* 24px — default content padding */
+  --kv-shell-padding-sm: 1rem;    /* 16px — mobile / compact padding */
+
+  /* ─── Content Area Max Widths ─── */
+  --kv-content-reading:  48rem;   /* 768px  — document editors, long-form */
+  --kv-content-compact:  56rem;   /* 896px  — forms, settings */
+  --kv-content-standard: 72rem;   /* 1152px — default workspace */
+  --kv-content-wide:     90rem;   /* 1440px — dashboards, analytics */
+
+  /* ─── Z-Index Scale ─── */
+  --kv-z-base:     0;
+  --kv-z-sticky:   10;    /* sticky page headers */
+  --kv-z-header:   20;    /* app header */
+  --kv-z-sidebar:  20;    /* sidebar (same layer as header) */
+  --kv-z-dropdown: 30;    /* dropdowns, tooltips */
+  --kv-z-overlay:  40;    /* backdrop overlays */
+  --kv-z-modal:    50;    /* modals, mobile drawers */
+}

@@ -10,7 +10,7 @@ import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Label } from "./ui/label";
 
-export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () => void }) {
+export default function SignInForm() {
   const router = useRouter();
   const { isPending } = authClient.useSession();
 
@@ -49,9 +49,7 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
   }
 
   return (
-    <div className="mx-auto w-full mt-10 max-w-md p-6">
-      <h1 className="mb-6 text-center text-3xl font-bold">Welcome Back</h1>
-
+    <div className="w-full space-y-4">
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -63,18 +61,20 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
         <div>
           <form.Field name="email">
             {(field) => (
-              <div className="space-y-2">
-                <Label htmlFor={field.name}>Email</Label>
+              <div className="space-y-1.5">
+                <Label htmlFor={field.name} className="text-xs font-semibold text-foreground">Email</Label>
                 <Input
                   id={field.name}
                   name={field.name}
                   type="email"
+                  placeholder="name@company.com"
                   value={field.state.value}
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
+                  className="h-9 px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring"
                 />
                 {field.state.meta.errors.map((error) => (
-                  <p key={error?.message} className="text-red-500">
+                  <p key={error?.message} className="text-destructive text-[11px] font-medium leading-none mt-1">
                     {error?.message}
                   </p>
                 ))}
@@ -86,18 +86,22 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
         <div>
           <form.Field name="password">
             {(field) => (
-              <div className="space-y-2">
-                <Label htmlFor={field.name}>Password</Label>
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <Label htmlFor={field.name} className="text-xs font-semibold text-foreground">Password</Label>
+                </div>
                 <Input
                   id={field.name}
                   name={field.name}
                   type="password"
+                  placeholder="••••••••"
                   value={field.state.value}
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
+                  className="h-9 px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring"
                 />
                 {field.state.meta.errors.map((error) => (
-                  <p key={error?.message} className="text-red-500">
+                  <p key={error?.message} className="text-destructive text-[11px] font-medium leading-none mt-1">
                     {error?.message}
                   </p>
                 ))}
@@ -110,24 +114,14 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
           {(state) => (
             <Button
               type="submit"
-              className="w-full"
+              className="w-full h-9 mt-2 font-semibold text-sm transition-all duration-200 cursor-pointer"
               disabled={!state.canSubmit || state.isSubmitting}
             >
-              {state.isSubmitting ? "Submitting..." : "Sign In"}
+              {state.isSubmitting ? "Signing In..." : "Sign In"}
             </Button>
           )}
         </form.Subscribe>
       </form>
-
-      <div className="mt-4 text-center">
-        <Button
-          variant="link"
-          onClick={onSwitchToSignUp}
-          className="text-indigo-600 hover:text-indigo-800"
-        >
-          Need an account? Sign Up
-        </Button>
-      </div>
     </div>
   );
 }

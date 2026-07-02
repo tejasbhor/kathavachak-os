@@ -1,0 +1,89 @@
+/**
+ * Kathavachak OS — Global Base Styles
+ *
+ * This file handles:
+ *  1. @font-face declarations (brand fonts)
+ *  2. Base typographic resets that can't be done in Tailwind utilities
+ *  3. Selection + focus ring brand colours
+ *  4. Scroll behaviour
+ */
+
+/* ─── Brand Fonts ─────────────────────────────────────────── */
+
+/**
+ * Rubik — Display / Wordmark / Heading font
+ * Loaded via next/font (see layout.tsx)
+ *
+ * Inter — UI / Body font
+ * Loaded via next/font (see layout.tsx)
+ */
+
+/* ─── Typography Resets ───────────────────────────────────── */
+
+/* Headings: display font (Rubik) for h1–h2, sans (Inter) for h3–h6 */
+h1,
+h2 {
+  font-family: var(--kv-font-editorial);
+  font-weight: var(--kv-weight-bold);
+  line-height: var(--kv-leading-heading);
+  letter-spacing: -0.02em;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--kv-font-sans);
+  font-weight: var(--kv-weight-semibold);
+  line-height: var(--kv-leading-heading);
+  letter-spacing: -0.01em;
+}
+
+/* Body copy */
+p {
+  line-height: var(--kv-leading-body);
+}
+
+/* ─── Brand Selection Colour ───────────────────────────────── */
+::selection {
+  background-color: var(--kv-amber-200);
+  color: var(--kv-brown-700);
+}
+
+.dark ::selection {
+  background-color: var(--kv-amber-dark-brd);
+  color: var(--kv-amber-dark-text);
+}
+
+/* ─── Focus Ring ───────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: var(--kv-radius-xs);
+}
+
+/* ─── Scrollbar (webkit) ───────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--kv-neutral-100);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--kv-neutral-300);
+  border-radius: var(--kv-radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--kv-amber-400);
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--kv-dark-fill-3);
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--kv-dark-fill);
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--kv-amber-dark-500);
+}

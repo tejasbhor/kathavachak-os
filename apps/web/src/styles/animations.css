@@ -1,0 +1,63 @@
+/**
+ * Kathavachak OS — Shell Animation Keyframes & Utilities
+ *
+ * All durations reference motion tokens from tokens.css:
+ *   --kv-duration-fast (0.1s), --kv-duration-mid (0.2s), --kv-duration-slow (0.3s)
+ *   --kv-ease-in-out, --kv-ease-out
+ */
+
+/* ─── Sidebar Drawer Animations ─────────────────────────── */
+
+@keyframes kv-slide-in-left {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes kv-slide-out-left {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+
+@keyframes kv-overlay-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes kv-overlay-fade-out {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+/* ─── Content Transitions ────────────────────────────────── */
+
+@keyframes kv-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes kv-fade-out {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(4px); }
+}
+
+/* ─── Utility Classes ────────────────────────────────────── */
+
+.kv-animate-slide-in {
+  animation: kv-slide-in-left var(--kv-duration-slow) var(--kv-ease-out) forwards;
+}
+
+.kv-animate-slide-out {
+  animation: kv-slide-out-left var(--kv-duration-mid) var(--kv-ease-in-out) forwards;
+}
+
+.kv-animate-overlay-in {
+  animation: kv-overlay-fade-in var(--kv-duration-slow) var(--kv-ease-out) forwards;
+}
+
+.kv-animate-overlay-out {
+  animation: kv-overlay-fade-out var(--kv-duration-mid) var(--kv-ease-in-out) forwards;
+}
+
+.kv-animate-fade-in {
+  animation: kv-fade-in var(--kv-duration-slow) var(--kv-ease-out) forwards;
+}

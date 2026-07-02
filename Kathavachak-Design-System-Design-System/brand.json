@@ -1,0 +1,123 @@
+{
+  "name": "Kathavachak Design System",
+  "tagline": "Kathavachak is a premium storytelling brand inspired by Indian culture and modern digital design.",
+  "description": "Kathavachak.co is a premium storytelling and personal branding company that helps creators, founders, professionals, and organizations transform their experiences into compelling stories that build trust and leave a lasting legacy.\n\nOur visual identity combines modern digital minimalism with the warmth of Indian storytelling traditions. Every design should feel authentic, human, editorial, calm, approachable, and premium.\n\nThe brand communicates wisdom through simplicity. We prioritize generous whitespace, rounded forms, expressive typography, thoughtful illustrations, and meaningful visual hierarchy over decorative complexity.\n\nPrimary audiences include entrepreneurs, educators, speakers, consultants, authors, coaches, startups, and professionals building a personal or business brand.\n\nBrand Values:\n• Storytelling\n• Legacy\n• Authenticity\n• Creativity\n• Learning\n• Human Connection\n• Simplicity\n• Trust\n\nBrand Personality:\nWarm • Wise • Creative • Minimal • Premium • Friendly • Modern • Inspiring\n\nTagline:\n\"We Tell Stories. You Leave Legacy.\"\n\nAlways preserve the Kathavachak visual identity.\n\nUse the uploaded logos as the canonical brand reference.\n\nUse Jane Frediction only for the Kathavachak wordmark, hero headings, campaign titles, featured quotes, and major display typography.\n\nUse Inter for all interface elements, body text, navigation, buttons, forms, captions, and supporting content.\n\nPrimary brand color:\n#F99C1E\n\nSecondary brand color:\n#7B4007\n\nLight Theme:\nWhite backgrounds with dark brown text and orange highlights.\n\nDark Theme:\nNear-black backgrounds with white text and orange highlights.\n\nDesign Style:\n• Editorial layouts\n• Premium whitespace\n• Rounded corners\n• Friendly vector illustrations\n• Thick outline icons\n• Soft shadows\n• Minimal gradients\n• Clean composition\n• High readability\n• Story-first hierarchy\n\nAvoid:\n• Glassmorphism\n• Neon colors\n• Heavy gradients\n• Sharp corners\n• Corporate blue palettes\n• Visual clutter\n• Aggressive typography\n\nEvery design should immediately communicate warmth, storytelling, creativity, and legacy while maintaining a modern digital aesthetic.",
+  "sourceUrl": "designmd://kathavachak-design-system",
+  "logo": {
+    "primary": null,
+    "alternates": [],
+    "notes": "No logo supplied in pasted DESIGN.md."
+  },
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#ffffff",
+      "oklch": "",
+      "name": "White",
+      "usage": "page canvas"
+    },
+    {
+      "role": "foreground",
+      "hex": "#111111",
+      "oklch": "",
+      "name": "Black",
+      "usage": "body text and headings"
+    },
+    {
+      "role": "accent",
+      "hex": "#f99c1e",
+      "oklch": "",
+      "name": "Primary",
+      "usage": "primary actions and emphasis"
+    },
+    {
+      "role": "surface",
+      "hex": "#f5f5f5",
+      "oklch": "",
+      "name": "Surface",
+      "usage": "cards and panels"
+    },
+    {
+      "role": "muted",
+      "hex": "#7b4007",
+      "oklch": "",
+      "name": "Secondary",
+      "usage": "secondary text and metadata"
+    },
+    {
+      "role": "border",
+      "hex": "#dedede",
+      "oklch": "",
+      "name": "Border",
+      "usage": "rules and dividers"
+    }
+  ],
+  "typography": {
+    "display": {
+      "family": "Jane Frediction",
+      "fallbacks": [
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        400,
+        700
+      ]
+    },
+    "body": {
+      "family": "Inter",
+      "fallbacks": [
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        400,
+        700
+      ]
+    }
+  },
+  "voice": {
+    "adjectives": [],
+    "tone": "Kathavachak.co is a premium storytelling and personal branding company that helps creators, founders, professionals, and organizations transform their experiences into compelling stories that build trust and leave a lasting legacy.",
+    "messagingPillars": [
+      "Kathavachak.co is a premium storytelling and personal branding company that helps creators, founders, professionals, and organizations transform their experiences into compelling stories that build trust and leave a lasting legacy.\n\nOur visual identity combines modern digital minimalism with the warmth of Indian storytelling traditions. Every design should feel authentic, human, editorial, calm, approachable, and premium.\n\nThe brand communicates wisdom through simplicity. We prioritize generous whitespace, rounded forms, expressive typography, thoughtful illustrations, and meaningful visual hierarchy over decorative complexity.\n\nPrimary audiences include entrepreneurs, educators, speakers, consultants, authors, coaches, startups, and professionals building a personal or business brand.\n\nBrand Values:\n• Storytelling\n• Legacy\n• Authenticity\n• Creativity\n• Learning\n• Human Connection\n• Simplicity\n• Trust\n\nBrand Personality:\nWarm • Wise • Creative • Minimal • Premium • Friendly • Modern • Inspiring\n\nTagline:\n\"We Tell Stories. You Leave Legacy.\"\n\nAlways preserve the Kathavachak visual identity.\n\nUse the uploaded logos as the canonical brand reference.\n\nUse Jane Frediction only for the Kathavachak wordmark, hero headings, campaign titles, featured quotes, and major display typography.\n\nUse Inter for all interface elements, body text, navigation, buttons, forms, captions, and supporting content.\n\nPrimary brand color:\n#F99C1E\n\nSecondary brand color:\n#7B4007\n\nLight Theme:\nWhite backgrounds with dark brown text and orange highlights.\n\nDark Theme:\nNear-black backgrounds with white text and orange highlights.\n\nDesign Style:\n• Editorial layouts\n• Premium whitespace\n• Rounded corners\n• Friendly vector illustrations\n• Thick outline icons\n• Soft shadows\n• Minimal gradients\n• Clean composition\n• High readability\n• Story-first hierarchy\n\nAvoid:\n• Glassmorphism\n• Neon colors\n• Heavy gradients\n• Sharp corners\n• Corporate blue palettes\n• Visual clutter\n• Aggressive typography\n\nEvery design should immediately communicate warmth, storytelling, creativity, and legacy while maintaining a modern digital aesthetic.",
+      "Kathavachak is a premium storytelling brand inspired by Indian culture and modern digital design."
+    ],
+    "vocabulary": {
+      "use": [],
+      "avoid": []
+    }
+  },
+  "imagery": {
+    "style": "",
+    "subjects": [],
+    "treatment": "",
+    "avoid": [],
+    "samples": [
+      {
+        "file": "imagery/Primary-logo-Light.png",
+        "kind": "upload"
+      },
+      {
+        "file": "imagery/Primary-logo.png",
+        "kind": "upload"
+      }
+    ]
+  },
+  "layout": {
+    "radius": "12",
+    "borderWeight": "1px",
+    "spacing": "Editorial",
+    "postureRules": [
+      "Component kit should cover: Rounded, Orange, White, Soft, Large, Outline, Simple, Flat, Friendly, Thick, Warm, Minimal."
+    ]
+  }
+}
